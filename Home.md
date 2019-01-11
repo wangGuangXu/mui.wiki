@@ -10,16 +10,16 @@
 
 **提示和技巧**
 
-* [使用WPF 4.0](Working-with-WPF-4.0)
-* [MEF使用指南](A-guide-to-using-MEF)
-* [添加自定义LOGO](Add-a-custom-logo)
-* [从MUI样式派生](Derive-from-MUI-styles)
+* [使用WPF 4.0](使用WPF 4.0)
+* [MEF使用指南](MEF使用指南)
+* [添加自定义LOGO](添加自定义LOGO)
+* [从MUI样式派生](从MUI样式派生)
 
 **外观**
 
-* [创建自定义主题](Create-a-custom-theme)
+* [创建自定义主题](创建自定义主题)
 * [Per monitor DPI Awareness](Per-monitor-DPI-Awareness)
-* [主题资源引用](Theme-resource-reference)
+* [主题资源引用](主题资源引用)
 
 **BBCode**
 * [BBCodeBlock](BBCodeBlock)
