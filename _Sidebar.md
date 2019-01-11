@@ -1,21 +1,21 @@
 **入门**
 
-* [屏幕截图](Screenshots)
-* [Getting started](Getting-started)
-* [Getting started without templates](Getting-started-without-templates)
-* [Predefined page layout](Predefined-page-layouts)
-* [Handle navigation events](Handle-navigation-events)
+* [屏幕截图](屏幕截图)
+* [入门](入门)
+* [无模板入门](无模板入门)
+* [预定义的页面布局](预定义的页面布局)
+* [处理导航事件](处理导航事件)
 
-**Tips and tricks**
+**提示和技巧**
 
-* [Working with WPF 4.0](Working-with-WPF-4.0)
-* [A guide to using MEF](A-guide-to-using-MEF)
-* [Add a custom logo](Add-a-custom-logo)
-* [Derive from MUI styles](Derive-from-MUI-styles)
+* [使用WPF 4.0](使用WPF 4.0)
+* [MEF使用指南](MEF使用指南)
+* [添加自定义Logo](添加自定义Logo)
+* [从MUI样式派生](从MUI样式派生)
 
-**Appearance**
+**外观**
 
-* [Create a custom theme](Create-a-custom-theme)
+* [创建自定义主题](创建自定义主题)
 * [Per monitor DPI Awareness](Per-monitor-DPI-Awareness)
 
 **BBCode**
