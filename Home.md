@@ -2,11 +2,11 @@
 
 **入门**
 
-* [屏幕截图](Screenshots)
-* [入门](Getting-started)
-* [无模板入门](Getting-started-without-templates)
-* [预定义的页面布局](Predefined-page-layouts)
-* [处理导航事件](Handle-navigation-events)
+* [屏幕截图](屏幕截图)
+* [入门](入门)
+* [无模板入门](无模板入门)
+* [预定义的页面布局](预定义的页面布局)
+* [处理导航事件](处理导航事件)
 
 **提示和技巧**
 
